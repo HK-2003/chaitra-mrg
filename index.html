@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fbf6ee" />
+  <title>Wedding Invitation</title>
+  <meta name="description" content="You are cordially invited to our wedding." />
+  <link rel="preload" href="vendor/fonts/cormorant-garamond-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="vendor/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="vendor/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js" } }
+  </script>
+</head>
+<body class="is-locked">
+  <!-- Fixed 3D stage: petals, gold dust, lotus mandala, diyas -->
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ============ COVER (temple doors) ============ -->
+  <section id="cover" class="cover" aria-label="Invitation cover">
+    <div class="gate" aria-hidden="true">
+      <div class="door door--l">
+        <span class="door__frame"></span>
+        <span class="door__arch"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="60" r="56" stroke-dasharray="2 5"/><circle cx="60" cy="60" r="44"/><path d="M60 92C48 80 46 64 60 44c14 20 12 36 0 48z"/><path d="M58 92C40 88 30 74 32 58c14 4 24 16 26 34"/><path d="M62 92c18-4 28-18 26-34-14 4-24 16-26 34"/><path d="M56 92C36 94 22 86 16 74c14-4 30 2 40 18"/><path d="M64 92c20 2 34-6 40-18-14-4-30 2-40 18"/><path d="M34 96h52"/><circle cx="60" cy="34" r="3" fill="currentColor"/></g></svg></span>
+        <span class="door__panel"></span>
+        <span class="door__ring"></span>
+      </div>
+      <div class="door door--r">
+        <span class="door__frame"></span>
+        <span class="door__arch"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="60" r="56" stroke-dasharray="2 5"/><circle cx="60" cy="60" r="44"/><path d="M60 92C48 80 46 64 60 44c14 20 12 36 0 48z"/><path d="M58 92C40 88 30 74 32 58c14 4 24 16 26 34"/><path d="M62 92c18-4 28-18 26-34-14 4-24 16-26 34"/><path d="M56 92C36 94 22 86 16 74c14-4 30 2 40 18"/><path d="M64 92c20 2 34-6 40-18-14-4-30 2-40 18"/><path d="M34 96h52"/><circle cx="60" cy="34" r="3" fill="currentColor"/></g></svg></span>
+        <span class="door__panel"></span>
+        <span class="door__ring"></span>
+      </div>
+    </div>
+    <div class="cover__flare" aria-hidden="true"></div>
+    <div class="toran" data-toran aria-hidden="true"></div>
+
+    <div class="cover__content">
+      <div class="cover__crest">
+        <div class="ganesha ganesha--cover" data-ganesha></div>
+        <p class="deva cover__mantra">॥ श्री गणेशाय नमः ॥</p>
+      </div>
+
+      <article class="plaque">
+        <figure class="plaque__window">
+          <img data-photo="cover" alt="The couple" />
+        </figure>
+        <div class="plaque__body">
+          <p class="eyebrow">Together with their families</p>
+          <h1 class="cover__names">
+            <span data-text="bride.name"></span>
+            <span class="amp" aria-label="and">&amp;</span>
+            <span data-text="groom.name"></span>
+          </h1>
+          <p class="cover__tagline" data-text="tagline"></p>
+          <p class="cover__date" data-text="dateText"></p>
+          <button id="openBtn" class="btn-open" type="button">
+            <span class="btn-open__glow" aria-hidden="true"></span>
+            <span class="btn-open__label">Open Invitation</span>
+            <svg class="btn-open__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </button>
+          <p class="cover__hint">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H4zM17 14h3v6h-3z" /></svg>
+            Best experienced with sound on
+          </p>
+          <div class="lang-pick" id="langPick" role="group" aria-labelledby="langPickTitle" hidden>
+            <p class="eyebrow" id="langPickTitle">Choose your language</p>
+            <p class="lang-pick__kn" lang="kn">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</p>
+            <div class="lang-pick__row">
+              <button class="lang-opt" type="button" data-lang="kn"><b lang="kn">ಕನ್ನಡ</b><small>Kannada</small></button>
+              <button class="lang-opt" type="button" data-lang="en"><b>English</b><small lang="kn">ಇಂಗ್ಲಿಷ್</small></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FLOATING CONTROLS ============ -->
+  <button id="langBtn" class="music-btn lang-btn" type="button" aria-label="Switch language"></button>
+  <button id="musicBtn" class="music-btn" type="button" aria-pressed="false" aria-label="Play music">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <!-- ============ INVITATION ============ -->
+  <main id="invite" class="invite" aria-hidden="true">
+
+    <!-- HERO -->
+    <section id="home" class="hero" data-section>
+      <div class="hero__media" id="heroSlides" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="ganesha ganesha--hero" data-ganesha data-draw></div>
+      <p class="deva hero__shloka" data-hero>
+        वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br />निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+      </p>
+      <p class="eyebrow" data-hero data-i18n="together">Together with their families</p>
+      <h2 class="hero__names" aria-label="">
+        <span class="hero__name" data-split data-text="bride.name"></span>
+        <span class="hero__weds" data-hero data-i18n="weds">weds</span>
+        <span class="hero__name" data-split data-text="groom.name"></span>
+      </h2>
+      <div class="hero__meta" data-hero>
+        <span data-text="dateText"></span>
+        <i aria-hidden="true"></i>
+        <span data-text="muhurthamText"></span>
+        <i aria-hidden="true"></i>
+        <span data-text="city"></span>
+      </div>
+
+      <div class="countdown" data-hero aria-live="polite">
+        <div><b data-cd="d">00</b><small data-i18n="days">Days</small></div>
+        <div><b data-cd="h">00</b><small data-i18n="hours">Hours</small></div>
+        <div><b data-cd="m">00</b><small data-i18n="minutes">Minutes</small></div>
+        <div><b data-cd="s">00</b><small data-i18n="seconds">Seconds</small></div>
+      </div>
+
+      <a href="#blessing" class="scroll-cue" data-hero aria-label="Scroll to continue">
+        <span data-i18n="scroll">Scroll</span><i></i>
+      </a>
+    </section>
+
+    <!-- BLESSING / INVITATION LETTER -->
+    <section id="blessing" class="blessing" data-section data-bg="blessing">
+      <div class="scroll" data-scroll>
+        <div class="scroll__rod scroll__rod--top" aria-hidden="true"><span class="scroll__stick"></span><span class="scroll__roll"></span></div>
+        <article class="scroll__sheet">
+          <p class="deva scroll-paper__om">ॐ</p>
+          <p class="scroll-paper__kicker" data-i18n="shubh">॥ Shri Kuladevata Prasanna ॥</p>
+          <p class="scroll-paper__text" data-text="invitationText"></p>
+          <div class="scroll-paper__pair">
+            <div>
+              <h3 data-text="bride.fullName"></h3>
+              <p data-text="bride.parents"></p>
+            </div>
+            <span class="scroll-paper__knot" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path d="M20 32a12 12 0 1 1 12 12M44 32a12 12 0 1 1-12-12" /><circle cx="32" cy="32" r="3" /></svg>
+            </span>
+            <div>
+              <h3 data-text="groom.fullName"></h3>
+              <p data-text="groom.parents"></p>
+            </div>
+          </div>
+          <p class="scroll-paper__date"><span data-text="dateText"></span><span data-text="muhurthamText"></span></p>
+        </article>
+        <div class="scroll__rod scroll__rod--bottom" aria-hidden="true"><span class="scroll__stick"></span><span class="scroll__roll"></span></div>
+        <p class="scroll__hint" aria-hidden="true"><span data-i18n="unroll">Scroll to unroll</span> <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" /></svg></p>
+      </div>
+    </section>
+
+    <!-- PHOTO INTERLUDE 1 -->
+    <section class="interlude" data-interlude="0" aria-label="Photograph of the couple">
+      <div class="interlude__media" data-backdrop="interludes.0"></div>
+      <div class="interlude__veil" aria-hidden="true"></div>
+      <blockquote class="interlude__quote">
+        <p class="eyebrow" data-text="interludes.0.eyebrow"></p>
+        <p class="interlude__line" data-text="interludes.0.quote"></p>
+      </blockquote>
+    </section>
+
+    <!-- COUPLE -->
+    <section id="couple" class="couple" data-section data-bg="couple">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="brideGroom">The Bride &amp; The Groom</p>
+        <h2 class="section-title" data-i18n-html="coupleTitle">Two hearts, <em>one promise</em></h2>
+      </header>
+      <div class="couple__grid">
+        <article class="person person--bride" data-reveal>
+          <figure class="arch arch--tall" data-tilt>
+            <img data-photo="bride" alt="The bride" />
+          </figure>
+          <div class="person__text">
+            <p class="eyebrow" data-i18n="bride">The Bride</p>
+            <h3 data-text="bride.fullName"></h3>
+            <p class="person__parents" data-text="bride.parents"></p>
+          </div>
+        </article>
+        <div class="couple__seal" aria-hidden="true" data-reveal>
+          <span data-monogram></span>
+        </div>
+        <article class="person person--groom" data-reveal>
+          <figure class="arch arch--tall" data-tilt>
+            <img data-photo="groom" alt="The groom" />
+          </figure>
+          <div class="person__text">
+            <p class="eyebrow" data-i18n="groom">The Groom</p>
+            <h3 data-text="groom.fullName"></h3>
+            <p class="person__parents" data-text="groom.parents"></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STORY + GALLERY -->
+    <section id="story" class="story" data-section data-bg="story">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="journey">Our Journey</p>
+        <h2 class="section-title" data-i18n-html="storyTitle">Written in <em>the stars</em></h2>
+      </header>
+      <div class="moments" id="gallery" aria-label="Photo gallery"></div>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" class="events" data-section data-bg="events">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="festivities">Wedding Festivities</p>
+        <h2 class="section-title" data-i18n-html="eventsTitle">The <em>ceremonies</em></h2>
+      </header>
+      <div class="events__days" role="tablist" aria-label="Filter by day" id="dayTabs"></div>
+      <ol class="timeline" id="eventList"></ol>
+    </section>
+
+    <!-- PHOTO INTERLUDE 2 -->
+    <section class="interlude interlude--right" data-interlude="1" aria-label="Photograph of the couple">
+      <div class="interlude__media" data-backdrop="interludes.1"></div>
+      <div class="interlude__veil" aria-hidden="true"></div>
+      <blockquote class="interlude__quote">
+        <p class="eyebrow" data-text="interludes.1.eyebrow"></p>
+        <p class="interlude__line" data-text="interludes.1.quote"></p>
+      </blockquote>
+    </section>
+
+    <!-- VENUE -->
+    <section id="venue" class="venue" data-section data-bg="venue">
+      <div class="venue__inner" data-reveal>
+        <div class="venue__text">
+          <p class="eyebrow" data-i18n="venueEyebrow">The Muhurtham Venue</p>
+          <h2 class="section-title" id="venueName" data-text=""></h2>
+          <p class="venue__addr" id="venueAddr"></p>
+          <p class="venue__when"><span data-text="dateText"></span> · <span data-text="muhurthamText"></span></p>
+          <div class="venue__actions">
+            <a class="btn btn--gold" id="venueDir" target="_blank" rel="noopener" data-i18n="getDirections">Get directions</a>
+            <button class="btn btn--ghost" id="venueCal" type="button" data-i18n="saveDate">Save the date</button>
+          </div>
+        </div>
+        <div class="venue__map">
+          <div class="venue__map-ph" id="mapPh">
+            <button class="btn btn--ghost" id="loadMap" type="button" data-i18n="showMap">Show map</button>
+            <small data-i18n="loadsMaps">Loads Google Maps</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINALE (photo backdrop) -->
+    <footer id="finale" class="finale" data-section>
+      <div class="finale__media" data-backdrop="finale"></div>
+      <div class="finale__veil" aria-hidden="true"></div>
+      <div class="finale__content">
+        <div class="ganesha ganesha--foot" data-ganesha></div>
+        <p class="eyebrow" data-reveal data-i18n="loveBlessings">With love &amp; blessings</p>
+        <p class="finale__line" data-reveal data-i18n-html="finaleLine">Your presence is the greatest blessing<br />we could ask for.</p>
+        <p class="finale__names" data-reveal><span data-text="bride.name"></span> <i>&amp;</i> <span data-text="groom.name"></span></p>
+        <p class="finale__when" data-reveal><span data-text="dateText"></span> · <span data-text="city"></span></p>
+        <p class="finale__families" data-text="families" data-reveal></p>
+        <p class="finale__tag" data-text="hashtag" data-reveal></p>
+        <div class="finale__actions" data-reveal>
+          <a class="btn btn--gold" href="#venue" data-i18n="getDirections">Get directions</a>
+          <button class="btn btn--ghost" id="shareBtn" type="button" data-i18n="share">Share invitation</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- COMPLIMENTS — the bride's family -->
+    <section id="family" class="family" data-section aria-labelledby="familyTitle">
+      <div class="family__inner">
+        <header class="family__head" data-reveal>
+          <p class="eyebrow" data-text="family.eyebrow"></p>
+          <h2 class="family__title" id="familyTitle" data-text="family.title"></h2>
+          <p class="family__sub" data-text="family.sub"></p>
+        </header>
+        <figure class="family__frame" data-reveal>
+          <div class="family__photo"><img data-photo="family" alt="The bride's family" loading="lazy" /></div>
+          <figcaption class="family__note" data-text="family.note"></figcaption>
+        </figure>
+        <p class="family__close deva" data-reveal data-i18n="shubhamastu">॥ शुभमस्तु ॥</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous photo">‹</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <audio id="song" preload="auto" loop playsinline></audio>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="js/config.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
