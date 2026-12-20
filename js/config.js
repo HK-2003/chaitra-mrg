@@ -25,14 +25,14 @@ window.WEDDING = {
   coverPos: "50% 26%",
 
   // Main muhurtham (used by the countdown) — keep the +05:30 for IST
-  date: "2027-02-14T10:30:00+05:30",
-  dateText: "Sunday · 14 February 2027",
-  muhurthamText: "Sumuhurtham at 10:30 AM",
-  city: "Bengaluru",
+  date: "2027-04-28T09:21:00+05:30",
+  dateText: "Wednesday · 28 April 2027",
+  muhurthamText: "Sumuhurtham at 9:21 AM",
+  city: "Aila",
   hashtag: "#ChaithraWedsAditya",
 
   invitationText:
-    "With the divine blessings of our Kuladevaru and Sri Parthasarathi, and the love of our elders, we joyfully invite you and your family to grace the auspicious wedding of our children and bless the couple as they begin their journey together.",
+    "With the blessings of our elders and loved ones, we're tying the knot! We would be truly overjoyed to have you with us to celebrate, laugh, and make unforgettable memories as we begin our forever together.",
 
   hosts: "Smt. Ashakirana & Sri Nandakishor  ·  Smt. Malathi & Sri Girish K",
 
@@ -59,24 +59,17 @@ window.WEDDING = {
   gallery: [
     { src: "assets/photos/film/6586.jpg", caption: "Two hearts, one heartbeat", pos: "50% 28%" },
     { src: "assets/photos/couple-2.jpg", caption: "The question", pos: "50% 45%" },
-    { src: "assets/photos/film/6657.jpg", caption: "Pure joy", pos: "50% 30%" },
-    { src: "assets/photos/film/6759.jpg", caption: "Hide & seek", pos: "50% 35%" },
-    { src: "assets/photos/film/6597.jpg", caption: "Only you", pos: "50% 25%" },
   ],
 
   // Ceremonies. icon: haldi | mehendi | sangeet | wedding | reception
   events: [
     {
       icon: "wedding", name: "Vivaha Muhurtham", sub: "The sacred wedding",
-      start: "2027-02-14T10:30:00+05:30", end: "2027-02-14T13:30:00+05:30",
-      venue: "Sri Kalyana Mantapa", address: "Sri Kalyana Mantapa, Basavanagudi, Bengaluru",
+      start: "2027-04-28T09:21:00+05:30", end: "2027-04-28T12:21:00+05:30",
+      venue: "Aila Durgaparameshwari Kalyana Mantapa", address: "Aila Durgaparameshwari Kalyana Mantapa",
+      mapUrl: "https://share.google/PAYfWCjXALbUmkBkP",
+      mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3892.8509695684133!2d74.90963659678957!3d12.657774700000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba361eb739950c3%3A0x1e76603dd61306b5!2sAila%20Shree%20Durgaparameshwari%20Kalabhavana!5e0!3m2!1sen!2sin!4v1797744157068!5m2!1sen!2sin",
       dress: "Traditional silks", highlight: true,
-    },
-    {
-      icon: "reception", name: "Reception", sub: "Dinner & celebration",
-      start: "2027-02-14T19:00:00+05:30", end: "2027-02-14T22:30:00+05:30",
-      venue: "The Leela Palace — Grand Ballroom", address: "The Leela Palace, Old Airport Rd, Bengaluru",
-      dress: "Black tie / festive",
     },
   ],
 
@@ -132,22 +125,18 @@ window.WEDDING = {
       parents: "ಶ್ರೀಮತಿ ಮಾಲತಿ ಮತ್ತು ಶ್ರೀ ಗಿರೀಶ್ ಕೆ ಅವರ ಸುಪುತ್ರ",
     },
     tagline: "ಎರಡು ಜೀವ, ಒಂದೇ ಪವಿತ್ರ ಅಗ್ನಿ — ಸಪ್ತಪದಿಯ ಏಳು ಹೆಜ್ಜೆ, ಬಾಳಿನುದ್ದಕ್ಕೂ ಜೊತೆಯಾಗಿ.",
-    dateText: "ಭಾನುವಾರ · 14 ಫೆಬ್ರವರಿ 2027",
-    muhurthamText: "ಬೆಳಿಗ್ಗೆ 10:30ಕ್ಕೆ ಸುಮುಹೂರ್ತ",
-    city: "ಬೆಂಗಳೂರು",
+    dateText: "ಬುಧವಾರ · 28 ಏಪ್ರಿಲ್ 2027",
+    muhurthamText: "ಬೆಳಿಗ್ಗೆ 9:21ಕ್ಕೆ ಸುಮುಹೂರ್ತ",
+    city: "ಐಲ",
     invitationText:
-      "ಕುಲದೇವರ ಹಾಗೂ ಶ್ರೀ ಪಾರ್ಥಸಾರಥಿಯ ದಿವ್ಯ ಅನುಗ್ರಹ ಮತ್ತು ಹಿರಿಯರ ಶುಭಾಶೀರ್ವಾದಗಳೊಂದಿಗೆ, ನಮ್ಮ ಮಕ್ಕಳ ಶುಭ ವಿವಾಹಕ್ಕೆ ತಾವು ಸಕುಟುಂಬ ಸಮೇತರಾಗಿ ಆಗಮಿಸಿ, ನವದಂಪತಿಗಳನ್ನು ಹರಸಬೇಕೆಂದು ಪ್ರೀತಿಪೂರ್ವಕವಾಗಿ ಆಹ್ವಾನಿಸುತ್ತೇವೆ.",
+      "ಹಿರಿಯರ ಹಾಗೂ ಪ್ರೀತಿಪಾತ್ರರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ ನಾವು ದಾಂಪತ್ಯ ಜೀವನಕ್ಕೆ ಕಾಲಿಡುತ್ತಿದ್ದೇವೆ! ನಮ್ಮ ಈ ಸಂಭ್ರಮದ ದಿನದಂದು ತಾವು ಆಗಮಿಸಿ, ನಗು, ಸಂತಸ ಹಾಗೂ ಶುಭ ಹಾರೈಕೆಗಳೊಂದಿಗೆ ನಮ್ಮ ಹೊಸ ಪಯಣವನ್ನು ಇನ್ನಷ್ಟು ವಿಶೇಷವಾಗಿಸಬೇಕೆಂದು ಪ್ರೀತಿಯಿಂದ ಆಹ್ವಾನಿಸುತ್ತಿದ್ದೇವೆ.",
     hosts: "ಶ್ರೀಮತಿ ಆಶಾಕಿರಣ ಮತ್ತು ಶ್ರೀ ನಂದಕಿಶೋರ್  ·  ಶ್ರೀಮತಿ ಮಾಲತಿ ಮತ್ತು ಶ್ರೀ ಗಿರೀಶ್ ಕೆ",
     gallery: [
       { caption: "ಎರಡು ಹೃದಯ, ಒಂದೇ ಬಡಿತ" },
       { caption: "ಆ ಪ್ರಶ್ನೆ" },
-      { caption: "ಅಪಾರ ಸಂತಸ" },
-      { caption: "ಕಣ್ಣಾಮುಚ್ಚಾಲೆ" },
-      { caption: "ನೀನೇ ಎಲ್ಲ" },
     ],
     events: [
-      { name: "ವಿವಾಹ ಮುಹೂರ್ತ", sub: "ಪವಿತ್ರ ವಿವಾಹ", venue: "ಶ್ರೀ ಕಲ್ಯಾಣ ಮಂಟಪ", address: "ಶ್ರೀ ಕಲ್ಯಾಣ ಮಂಟಪ, ಬಸವನಗುಡಿ, ಬೆಂಗಳೂರು", dress: "ಸಾಂಪ್ರದಾಯಿಕ ರೇಷ್ಮೆ ಉಡುಗೆ" },
-      { name: "ಆರತಕ್ಷತೆ", sub: "ಭೋಜನ ಮತ್ತು ಸಂಭ್ರಮ", venue: "ದಿ ಲೀಲಾ ಪ್ಯಾಲೇಸ್ — ಗ್ರ್ಯಾಂಡ್ ಬಾಲ್‌ರೂಮ್", address: "ದಿ ಲೀಲಾ ಪ್ಯಾಲೇಸ್, ಹಳೆ ವಿಮಾನ ನಿಲ್ದಾಣ ರಸ್ತೆ, ಬೆಂಗಳೂರು", dress: "ಔಪಚಾರಿಕ / ಹಬ್ಬದ ಉಡುಗೆ" },
+      { name: "ವಿವಾಹ ಮುಹೂರ್ತ", sub: "ಪವಿತ್ರ ವಿವಾಹ", venue: "ಐಲ ದುರ್ಗಾಪರಮೇಶ್ವರಿ ಕಲ್ಯಾಣ ಮಂಟಪ", address: "ಐಲ ದುರ್ಗಾಪರಮೇಶ್ವರಿ ಕಲ್ಯಾಣ ಮಂಟಪ", dress: "ಸಾಂಪ್ರದಾಯಿಕ ರೇಷ್ಮೆ ಉಡುಗೆ" },
     ],
     interludes: [
       { eyebrow: "ಅನಂತದ ಆರಂಭ", quote: "ಈ ಜಗತ್ತಿನ ಎಲ್ಲ ದಾರಿಗಳಲ್ಲಿ, ನನ್ನ ಪ್ರತಿ ಹೆಜ್ಜೆಯೂ ನಿನ್ನೆಡೆಗೇ ಸಾಗುತ್ತದೆ." },

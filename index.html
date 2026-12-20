@@ -48,30 +48,41 @@
         <figure class="plaque__window">
           <img data-photo="cover" alt="The couple" />
         </figure>
+        <div class="plaque__seal" aria-hidden="true"><span data-monogram></span></div>
         <div class="plaque__body">
-          <p class="eyebrow">Together with their families</p>
+          <p class="eyebrow" data-i18n="together" hidden>Together with their families</p>
           <h1 class="cover__names">
             <span data-text="bride.name"></span>
             <span class="amp" aria-label="and">&amp;</span>
             <span data-text="groom.name"></span>
           </h1>
-          <p class="cover__tagline" data-text="tagline"></p>
-          <p class="cover__date" data-text="dateText"></p>
-          <button id="openBtn" class="btn-open" type="button">
+          <p class="cover__tagline" data-text="tagline" hidden></p>
+          <p class="cover__date" data-text="dateText" hidden></p>
+          <button id="openBtn" class="btn-open" type="button" hidden>
             <span class="btn-open__glow" aria-hidden="true"></span>
-            <span class="btn-open__label">Open Invitation</span>
+            <span class="btn-open__label" data-i18n="openInvitation">Open Invitation</span>
             <svg class="btn-open__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
           </button>
-          <p class="cover__hint">
+          <p class="cover__hint" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H4zM17 14h3v6h-3z" /></svg>
-            Best experienced with sound on
+            <span data-i18n="bestSound">Best experienced with sound on</span>
           </p>
-          <div class="lang-pick" id="langPick" role="group" aria-labelledby="langPickTitle" hidden>
-            <p class="eyebrow" id="langPickTitle">Choose your language</p>
-            <p class="lang-pick__kn" lang="kn">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</p>
+          <div class="lang-pick" id="langPick" role="group" aria-labelledby="langPickTitle">
+            <div class="lang-pick__head">
+              <p class="eyebrow" id="langPickTitle">Choose your language</p>
+              <p class="lang-pick__kn" lang="kn">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</p>
+            </div>
             <div class="lang-pick__row">
-              <button class="lang-opt" type="button" data-lang="kn"><b lang="kn">ಕನ್ನಡ</b><small>Kannada</small></button>
-              <button class="lang-opt" type="button" data-lang="en"><b>English</b><small lang="kn">ಇಂಗ್ಲಿಷ್</small></button>
+              <button class="lang-opt" type="button" data-lang="kn">
+                <span class="lang-opt__glyph" lang="kn" aria-hidden="true">ಕ</span>
+                <span class="lang-opt__text"><b lang="kn">ಕನ್ನಡ</b><small>Kannada</small></span>
+                <svg class="lang-opt__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
+              <button class="lang-opt" type="button" data-lang="en">
+                <span class="lang-opt__glyph" aria-hidden="true">A</span>
+                <span class="lang-opt__text"><b>English</b><small lang="kn">ಇಂಗ್ಲಿಷ್</small></span>
+                <svg class="lang-opt__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </button>
             </div>
           </div>
         </div>
@@ -106,8 +117,6 @@
         <span data-text="dateText"></span>
         <i aria-hidden="true"></i>
         <span data-text="muhurthamText"></span>
-        <i aria-hidden="true"></i>
-        <span data-text="city"></span>
       </div>
 
       <div class="countdown" data-hero aria-live="polite">
@@ -133,14 +142,12 @@
           <div class="scroll-paper__pair">
             <div>
               <h3 data-text="bride.fullName"></h3>
-              <p data-text="bride.parents"></p>
             </div>
             <span class="scroll-paper__knot" aria-hidden="true">
               <svg viewBox="0 0 64 64"><path d="M20 32a12 12 0 1 1 12 12M44 32a12 12 0 1 1-12-12" /><circle cx="32" cy="32" r="3" /></svg>
             </span>
             <div>
               <h3 data-text="groom.fullName"></h3>
-              <p data-text="groom.parents"></p>
             </div>
           </div>
           <p class="scroll-paper__date"><span data-text="dateText"></span><span data-text="muhurthamText"></span></p>
@@ -148,16 +155,6 @@
         <div class="scroll__rod scroll__rod--bottom" aria-hidden="true"><span class="scroll__stick"></span><span class="scroll__roll"></span></div>
         <p class="scroll__hint" aria-hidden="true"><span data-i18n="unroll">Scroll to unroll</span> <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" /></svg></p>
       </div>
-    </section>
-
-    <!-- PHOTO INTERLUDE 1 -->
-    <section class="interlude" data-interlude="0" aria-label="Photograph of the couple">
-      <div class="interlude__media" data-backdrop="interludes.0"></div>
-      <div class="interlude__veil" aria-hidden="true"></div>
-      <blockquote class="interlude__quote">
-        <p class="eyebrow" data-text="interludes.0.eyebrow"></p>
-        <p class="interlude__line" data-text="interludes.0.quote"></p>
-      </blockquote>
     </section>
 
     <!-- COUPLE -->
@@ -174,7 +171,6 @@
           <div class="person__text">
             <p class="eyebrow" data-i18n="bride">The Bride</p>
             <h3 data-text="bride.fullName"></h3>
-            <p class="person__parents" data-text="bride.parents"></p>
           </div>
         </article>
         <div class="couple__seal" aria-hidden="true" data-reveal>
@@ -187,39 +183,9 @@
           <div class="person__text">
             <p class="eyebrow" data-i18n="groom">The Groom</p>
             <h3 data-text="groom.fullName"></h3>
-            <p class="person__parents" data-text="groom.parents"></p>
           </div>
         </article>
       </div>
-    </section>
-
-    <!-- STORY + GALLERY -->
-    <section id="story" class="story" data-section data-bg="story">
-      <header class="section-head" data-reveal>
-        <p class="eyebrow" data-i18n="journey">Our Journey</p>
-        <h2 class="section-title" data-i18n-html="storyTitle">Written in <em>the stars</em></h2>
-      </header>
-      <div class="moments" id="gallery" aria-label="Photo gallery"></div>
-    </section>
-
-    <!-- EVENTS -->
-    <section id="events" class="events" data-section data-bg="events">
-      <header class="section-head" data-reveal>
-        <p class="eyebrow" data-i18n="festivities">Wedding Festivities</p>
-        <h2 class="section-title" data-i18n-html="eventsTitle">The <em>ceremonies</em></h2>
-      </header>
-      <div class="events__days" role="tablist" aria-label="Filter by day" id="dayTabs"></div>
-      <ol class="timeline" id="eventList"></ol>
-    </section>
-
-    <!-- PHOTO INTERLUDE 2 -->
-    <section class="interlude interlude--right" data-interlude="1" aria-label="Photograph of the couple">
-      <div class="interlude__media" data-backdrop="interludes.1"></div>
-      <div class="interlude__veil" aria-hidden="true"></div>
-      <blockquote class="interlude__quote">
-        <p class="eyebrow" data-text="interludes.1.eyebrow"></p>
-        <p class="interlude__line" data-text="interludes.1.quote"></p>
-      </blockquote>
     </section>
 
     <!-- VENUE -->
@@ -254,12 +220,7 @@
         <p class="finale__line" data-reveal data-i18n-html="finaleLine">Your presence is the greatest blessing<br />we could ask for.</p>
         <p class="finale__names" data-reveal><span data-text="bride.name"></span> <i>&amp;</i> <span data-text="groom.name"></span></p>
         <p class="finale__when" data-reveal><span data-text="dateText"></span> · <span data-text="city"></span></p>
-        <p class="finale__families" data-text="families" data-reveal></p>
         <p class="finale__tag" data-text="hashtag" data-reveal></p>
-        <div class="finale__actions" data-reveal>
-          <a class="btn btn--gold" href="#venue" data-i18n="getDirections">Get directions</a>
-          <button class="btn btn--ghost" id="shareBtn" type="button" data-i18n="share">Share invitation</button>
-        </div>
       </div>
     </footer>
 

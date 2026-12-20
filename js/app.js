@@ -20,7 +20,7 @@ const merge = (base, over) => {
 const CONTENT = { en: BASE, kn: merge(BASE, BASE.kn) };
 const UI = {
   en: {
-    together: "Together with their families", weds: "weds",
+    together: "Join us in celebrating", weds: "weds",
     days: "Days", hours: "Hours", minutes: "Minutes", seconds: "Seconds", scroll: "Scroll",
     shubh: "॥ Shri Kuladevata Prasanna ॥", unroll: "Scroll to unroll",
     brideGroom: "The Bride & The Groom", coupleTitle: "Two hearts, <em>one promise</em>", bride: "The Bride", groom: "The Groom",
@@ -28,14 +28,15 @@ const UI = {
     festivities: "Wedding Festivities", eventsTitle: "The <em>ceremonies</em>", allDays: "All days",
     directions: "Directions", gcal: "Google Calendar", ics: "Apple / Outlook", dress: "Dress code",
     venueEyebrow: "The Muhurtham Venue", getDirections: "Get directions", saveDate: "Save the date", showMap: "Show map", loadsMaps: "Loads Google Maps",
-    loveBlessings: "With love & blessings", finaleLine: "Your presence is the greatest blessing<br />we could ask for.", share: "Share invitation",
+    loveBlessings: "Can't wait to celebrate with you", finaleLine: "Your presence, laughter, and love<br />mean the world to us.", share: "Share invitation",
     shubhamastu: "॥ शुभमस्तु ॥",
-    justMarried: "Just married", thanks: "Thank you for your blessings",
+    justMarried: "Just married", thanks: "Thank you for celebrating with us",
     copied: "Invitation link copied", shareFail: "Couldn't share — copy the link from the address bar",
+    openInvitation: "Open Invitation", bestSound: "Best experienced with sound on",
     title: "Wedding Invitation", switchTo: "ಕನ್ನಡ", switchLabel: "ಕನ್ನಡದಲ್ಲಿ ನೋಡಿ — View in Kannada",
   },
   kn: {
-    together: "ಉಭಯ ಕುಟುಂಬಗಳ ಹಾರೈಕೆಯೊಂದಿಗೆ", weds: "ಮತ್ತು",
+    together: "ನಮ್ಮ ಸಂಭ್ರಮದಲ್ಲಿ ಭಾಗಿಯಾಗಿ", weds: "ಮತ್ತು",
     days: "ದಿನ", hours: "ಗಂಟೆ", minutes: "ನಿಮಿಷ", seconds: "ಸೆಕೆಂಡು", scroll: "ಮುಂದೆ",
     shubh: "॥ ಶ್ರೀ ಕುಲದೇವತಾ ಪ್ರಸನ್ನ ॥", unroll: "ಸುರುಳಿ ಬಿಚ್ಚಲು ಕೆಳಗೆ ಸರಿಸಿ",
     brideGroom: "ವಧು ಮತ್ತು ವರ", coupleTitle: "ಎರಡು ಹೃದಯ, <em>ಒಂದೇ ವಚನ</em>", bride: "ವಧು", groom: "ವರ",
@@ -43,10 +44,11 @@ const UI = {
     festivities: "ವಿವಾಹ ಮಹೋತ್ಸವ", eventsTitle: "ಶುಭ <em>ಕಾರ್ಯಕ್ರಮಗಳು</em>", allDays: "ಎಲ್ಲಾ ದಿನಗಳು",
     directions: "ದಾರಿ", gcal: "ಗೂಗಲ್ ಕ್ಯಾಲೆಂಡರ್", ics: "Apple / Outlook", dress: "ಉಡುಗೆ",
     venueEyebrow: "ಮುಹೂರ್ತದ ಸ್ಥಳ", getDirections: "ದಾರಿ ತೋರಿಸಿ", saveDate: "ದಿನಾಂಕ ಉಳಿಸಿ", showMap: "ನಕ್ಷೆ ತೋರಿಸಿ", loadsMaps: "ಗೂಗಲ್ ನಕ್ಷೆ ತೆರೆಯುತ್ತದೆ",
-    loveBlessings: "ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ", finaleLine: "ತಮ್ಮ ಉಪಸ್ಥಿತಿಯೇ<br />ನಮಗೆ ಅತಿ ದೊಡ್ಡ ಆಶೀರ್ವಾದ.", share: "ಆಹ್ವಾನ ಹಂಚಿಕೊಳ್ಳಿ",
+    loveBlessings: "ನಿಮ್ಮೊಂದಿಗೆ ಸಂಭ್ರಮಿಸಲು ಕಾಯುತ್ತಿದ್ದೇವೆ", finaleLine: "ನಿಮ್ಮ ಉಪಸ್ಥಿತಿ, ನಗು ಮತ್ತು ಪ್ರೀತಿಯೇ<br />ನಮಗೆ ಅತಿ ದೊಡ್ಡ ಸಂಭ್ರಮ.", share: "ಆಹ್ವಾನ ಹಂಚಿಕೊಳ್ಳಿ",
     shubhamastu: "॥ ಶುಭಮಸ್ತು ॥",
-    justMarried: "ವಿವಾಹ ಸಂಪನ್ನ", thanks: "ತಮ್ಮ ಆಶೀರ್ವಾದಕ್ಕೆ ಧನ್ಯವಾದಗಳು",
+    justMarried: "ವಿವಾಹ ಸಂಪನ್ನ", thanks: "ನಮ್ಮೊಂದಿಗೆ ಸಂಭ್ರಮಿಸಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು",
     copied: "ಆಹ್ವಾನದ ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ", shareFail: "ಹಂಚಲು ಆಗಲಿಲ್ಲ — ವಿಳಾಸ ಪಟ್ಟಿಯಿಂದ ಲಿಂಕ್ ನಕಲಿಸಿ",
+    openInvitation: "ಆಹ್ವಾನ ತೆರೆಯಿರಿ", bestSound: "ಸಂಗೀತದೊಂದಿಗೆ ಆನಂದಿಸಿ",
     title: "ವಿವಾಹ ಆಹ್ವಾನ", switchTo: "EN", switchLabel: "View in English",
   },
 };
@@ -207,13 +209,13 @@ $$("[data-bg]").forEach((sec) => {
 /* ---------------- gallery + lightbox ---------------- */
 const gallery = $("#gallery");
 const shots = (W.gallery || []).map((g, i) => ({ ...g, ok: true, i }));
-shots.forEach((g, i) => {
+if (gallery) shots.forEach((g, i) => {
   const b = document.createElement("button");
   b.type = "button";
   b.className = "moment" + (i % 6 === 0 || i % 6 === 4 ? " is-arch" : "");
   b.setAttribute("aria-label", `Open photo: ${g.caption || "photo " + (i + 1)}`);
   b.dataset.reveal = "";
-  b.innerHTML = `<img alt="${esc(g.caption || "")}" loading="lazy" /><span class="cap" data-text="gallery.${i}.caption"></span>`;
+  b.innerHTML = `<img alt="${esc(g.caption || "")}" loading="lazy" />`;
   setPhoto($("img", b), g.src, "", g.caption || "Photo", () => {
     g.ok = false;
     b.disabled = true;
@@ -319,31 +321,34 @@ function downloadIcs(ev) {
 const dirUrl = (addr) => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addr)}`;
 
 const events = BASE.events || []; // English copy: used for maps, calendar & .ics
-$("#eventList").innerHTML = events
-  .map((ev, i) => `
-  <li class="tl ${ev.highlight ? "is-main" : ""}" data-day="${dayKey(ev.start)}" data-tl>
-    <div class="tl__when" data-when="${i}"></div>
-    <span class="tl__node" aria-hidden="true"><svg viewBox="0 0 24 24">${ICONS[ev.icon] || ICONS.wedding}</svg></span>
-    <div class="tl__body">
-      <span class="tl__sub" data-text="events.${i}.sub"></span>
-      <h3 class="tl__name" data-text="events.${i}.name"></h3>
-      <p class="tl__venue" data-text="events.${i}.venue"></p>
-      <p class="tl__addr" data-text="events.${i}.address"></p>
-      ${ev.dress ? `<span class="tl__dress"><span data-i18n="dress"></span> · <span data-text="events.${i}.dress"></span></span>` : ""}
-      <div class="tl__actions">
-        <a class="btn btn--ghost btn--sm" href="${dirUrl(ev.address)}" target="_blank" rel="noopener" data-i18n="directions"></a>
-        <a class="btn btn--ghost btn--sm" href="${gcalUrl(ev)}" target="_blank" rel="noopener" data-i18n="gcal"></a>
-        <button class="btn btn--ghost btn--sm" type="button" data-ics="${i}" data-i18n="ics"></button>
+const eventList = $("#eventList");
+if (eventList) {
+  eventList.innerHTML = events
+    .map((ev, i) => `
+    <li class="tl ${ev.highlight ? "is-main" : ""}" data-day="${dayKey(ev.start)}" data-tl>
+      <div class="tl__when" data-when="${i}"></div>
+      <span class="tl__node" aria-hidden="true"><svg viewBox="0 0 24 24">${ICONS[ev.icon] || ICONS.wedding}</svg></span>
+      <div class="tl__body">
+        <span class="tl__sub" data-text="events.${i}.sub"></span>
+        <h3 class="tl__name" data-text="events.${i}.name"></h3>
+        <p class="tl__venue" data-text="events.${i}.venue"></p>
+        <p class="tl__addr" data-text="events.${i}.address"></p>
+        ${ev.dress ? `<span class="tl__dress"><span data-i18n="dress"></span> · <span data-text="events.${i}.dress"></span></span>` : ""}
+        <div class="tl__actions">
+          <a class="btn btn--ghost btn--sm" href="${dirUrl(ev.address)}" target="_blank" rel="noopener" data-i18n="directions"></a>
+          <a class="btn btn--ghost btn--sm" href="${gcalUrl(ev)}" target="_blank" rel="noopener" data-i18n="gcal"></a>
+          <button class="btn btn--ghost btn--sm" type="button" data-ics="${i}" data-i18n="ics"></button>
+        </div>
       </div>
-    </div>
-  </li>`)
-  .join("");
-$$("[data-ics]").forEach((b) => b.addEventListener("click", () => downloadIcs(events[+b.dataset.ics])));
+    </li>`)
+    .join("");
+  $$("[data-ics]").forEach((b) => b.addEventListener("click", () => downloadIcs(events[+b.dataset.ics])));
+}
 
 /* day filter tabs */
 const days = [...new Map(events.map((e) => [dayKey(e.start), e.start])).entries()];
 const tabs = $("#dayTabs");
-if (days.length > 1) {
+if (tabs && days.length > 1) {
   tabs.innerHTML =
     `<button class="chip" role="tab" aria-selected="true" data-day="all" data-i18n="allDays"></button>` +
     days.map(([k, iso]) => `<button class="chip" role="tab" aria-selected="false" data-day="${k}" data-chip-iso="${iso}"></button>`).join("");
@@ -358,24 +363,30 @@ if (days.length > 1) {
     });
     ScrollTrigger.refresh();
   });
-} else tabs.remove();
+} else tabs?.remove();
 
 /* ---------------- venue ---------------- */
 const main = events.find((e) => e.highlight) || events[0];
 if (main) {
   const mi = events.indexOf(main);
   $("#venueName").dataset.text = `events.${mi}.venue`;
-  $("#venueAddr").dataset.text = `events.${mi}.address`;
-  $("#venueDir").href = dirUrl(main.address);
+  if (main.address && main.address !== main.venue) {
+    $("#venueAddr").dataset.text = `events.${mi}.address`;
+  } else {
+    $("#venueAddr").hidden = true;
+  }
+  $("#venueDir").href = main.mapUrl || dirUrl(main.address);
   $("#venueCal").addEventListener("click", () => window.open(gcalUrl(main), "_blank", "noopener"));
-  $("#loadMap").addEventListener("click", () => {
+  const mapPh = $("#mapPh");
+  if (mapPh) {
     const f = document.createElement("iframe");
     f.title = `Map of ${main.venue}`;
     f.loading = "lazy";
-    f.referrerPolicy = "no-referrer-when-downgrade";
-    f.src = `https://maps.google.com/maps?q=${encodeURIComponent(main.venue + ", " + main.address)}&z=15&output=embed`;
-    $("#mapPh").replaceWith(f);
-  });
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.src = main.mapEmbedUrl || `https://maps.google.com/maps?q=${encodeURIComponent(main.venue + ", " + main.address)}&z=15&output=embed`;
+    mapPh.replaceWith(f);
+  }
 }
 
 renderText();
@@ -684,37 +695,47 @@ if (!reduced) {
   gsap.from(".cover .toran", { y: -60, opacity: 0, duration: 1.4, ease: "power3.out", delay: 0.1 });
   gsap.from(".cover__crest > *", { opacity: 0, y: -16, duration: 1.2, stagger: 0.1, ease: "power3.out", delay: 0.2 });
   gsap.from(".plaque", { opacity: 0, y: 40, scale: 0.97, duration: 1.4, ease: "power3.out", delay: 0.25 });
-  gsap.from(".plaque__body > *", { opacity: 0, y: 16, duration: 1, stagger: 0.07, ease: "power3.out", delay: 0.6 });
+  gsap.from(".lang-pick > *", { opacity: 0, y: 16, duration: 1, stagger: 0.07, ease: "power3.out", delay: 0.6 });
 }
 
 const openBtn = $("#openBtn");
 const langPick = $("#langPick");
-openBtn.addEventListener("click", showLangPick);
+const coverIntroEls = $$(".plaque__body > [hidden]");
 
-/* step 1 — "Open Invitation" starts the music and asks: Kannada or English? */
-function showLangPick() {
-  if (openBtn.disabled) return;
-  openBtn.disabled = true;
-  synth.unlock();      // must happen inside the tap for iOS
-  music.play();
-  const rest = $$(".plaque__body > :not(.lang-pick)");
-  gsap.timeline()
-    .to(openBtn, { scale: 0.94, duration: 0.12, ease: "power2.out" })
-    .to(rest, { opacity: 0, y: -10, duration: 0.35, stagger: 0.03, ease: "power2.in" })
-    .add(() => {
-      rest.forEach((el) => (el.style.display = "none"));
-      langPick.hidden = false;
-      const pref = localStorage.getItem("invite-lang");
-      $(`.lang-opt[data-lang="${pref === "en" ? "en" : "kn"}"]`, langPick).focus({ preventScroll: true });
-    })
-    .from($$(".lang-pick > *", langPick), { opacity: 0, y: 14, duration: 0.6, stagger: 0.08, ease: "power3.out" });
-}
+/* step 1 — choose Kannada or English first */
 $$(".lang-opt", langPick).forEach((b) => b.addEventListener("click", () => {
   if (langPick.dataset.done) return;
   langPick.dataset.done = "1";
   setLang(b.dataset.lang);
-  gsap.to(b, { scale: 0.96, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", onComplete: openInvitation });
+  if (reduced) {
+    langPick.hidden = true;
+    coverIntroEls.forEach((el) => (el.hidden = false));
+    openBtn.focus({ preventScroll: true });
+    return;
+  }
+  gsap.timeline()
+    .to(b, { scale: 0.96, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out" })
+    .to($$(".lang-pick > *", langPick), { opacity: 0, y: -10, duration: 0.3, stagger: 0.03, ease: "power2.in" })
+    .add(() => {
+      langPick.hidden = true;
+      coverIntroEls.forEach((el) => (el.hidden = false));
+      openBtn.focus({ preventScroll: true });
+    })
+    .from(coverIntroEls, { opacity: 0, y: 14, duration: 0.55, stagger: 0.06, ease: "power3.out" });
 }));
+
+/* step 2 — "Open Invitation" starts the music and opens the doors */
+openBtn.addEventListener("click", () => {
+  if (openBtn.disabled) return;
+  openBtn.disabled = true;
+  synth.unlock();      // must happen inside the tap for iOS
+  music.play();
+  if (reduced) {
+    openInvitation();
+    return;
+  }
+  gsap.to(openBtn, { scale: 0.94, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", onComplete: openInvitation });
+});
 
 function setLang(lang) {
   LANG = lang === "kn" ? "kn" : "en";
@@ -851,7 +872,7 @@ $$(".interlude").forEach((sec) => {
     });
     if (img) gsap.fromTo(img, { yPercent: -8, scale: 1.18 }, { yPercent: 8, scale: 1.05, ease: "none", scrollTrigger: { trigger: sec, start: "top bottom", end: "bottom top", scrub: true } });
   }
-  gsap.from(q.children, { opacity: 0, y: 40, filter: "blur(6px)", duration: 1.4, stagger: 0.18, ease: "power3.out", scrollTrigger: { trigger: sec, start: "top 45%", once: true } });
+  if (q) gsap.from(q.children, { opacity: 0, y: 40, filter: "blur(6px)", duration: 1.4, stagger: 0.18, ease: "power3.out", scrollTrigger: { trigger: sec, start: "top 45%", once: true } });
 });
 if (!reduced) {
   const fImg = $(".finale__media img");
@@ -887,7 +908,7 @@ function toast(msg) {
   clearTimeout(toastT);
   toastT = setTimeout(() => toastEl.classList.remove("is-on"), 2600);
 }
-$("#shareBtn").addEventListener("click", async () => {
+$("#shareBtn")?.addEventListener("click", async () => {
   const data = { title: `${W.bride.name} & ${W.groom.name} — ${t("title")}`, text: `${W.tagline}\n${W.dateText}`, url: location.href };
   try {
     if (navigator.share) return await navigator.share(data);
